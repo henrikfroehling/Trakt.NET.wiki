@@ -22,7 +22,7 @@ client.Configuration.ForceAuthorization = true;
 
 By default, the library throws exceptions when a request fails. See [Exception handling section](https://github.com/henrikfroehling/Trakt.NET/wiki/07-Exception-Handling) for more information.
 
-You toggle this behaviour with the following setting:
+You can toggle this behaviour with the following setting:
 
 ```csharp
 client.Configuration.ThrowResponseExceptions = true;

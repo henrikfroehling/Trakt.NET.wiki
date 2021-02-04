@@ -4,7 +4,7 @@ using TraktNet;
 var client = new TraktClient("ClientID", "OptionalClientSecret");
 ```
 
-The Trakt.NET library allows you to use the sandbox environment of the Trakt API, which is disabled by default.
+The library allows you to use the sandbox environment of the Trakt API, which is disabled by default.
 
 You can enable the usage of the sandbox environment with the following setting:
 

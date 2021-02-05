@@ -17,6 +17,7 @@
 - **[Async](https://github.com/henrikfroehling/Trakt.NET/wiki/06-Async)**
 - **[Exception Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/07-Exception-Handling)**
 - **[Null Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/08-Null-Handling)**
+- **[Responses]()**
 - **[Modules](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules)**
   - [Authentication](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#authentication)
   - [Calendar](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#calendar)

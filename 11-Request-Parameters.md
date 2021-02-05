@@ -1,9 +1,5 @@
-### Extended Info
+## Extended Info
 
-***
+## Filters
 
-### Filters
-
-***
-
-### Multiple Ids
+## Multiple Ids

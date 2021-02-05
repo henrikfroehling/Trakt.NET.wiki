@@ -50,3 +50,7 @@ var client = new TraktClient
 ```
 
 _**Note: A client id for your [Trakt application](https://trakt.tv/oauth/applications) will always be needed.**_
+
+[Previous Pages (Namespaces)](https://github.com/henrikfroehling/Trakt.NET/wiki/02-Namespaces)
+
+[Next Page (Configuration)](https://github.com/henrikfroehling/Trakt.NET/wiki/04-Configuration)

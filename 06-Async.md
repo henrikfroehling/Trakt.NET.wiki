@@ -12,3 +12,7 @@ var result = await task;
 
 await client.[ModuleName].[MethodName]Async([parameters]);
 ```
+
+[Previous Page (Authentication)](https://github.com/henrikfroehling/Trakt.NET/wiki/05-Authentication)
+
+[Next Page (Exception Handling)](https://github.com/henrikfroehling/Trakt.NET/wiki/07-Exception-Handling)

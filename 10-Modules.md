@@ -119,3 +119,7 @@ Access this module via `TraktClient.Sync`.
 This module contains all methods, that are described in the [Trakt API Users section](https://trakt.docs.apiary.io/#reference/users).
 
 Access this module via `TraktClient.Users`.
+
+[Previous Page (Responses)](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses)
+
+[Next Page (Request Parameters)](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters)

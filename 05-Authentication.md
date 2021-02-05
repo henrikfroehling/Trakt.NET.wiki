@@ -11,7 +11,6 @@ The TraktAuthorization class represents such authorization information. It also 
 If you already have an access token (and optionally a refresh token), you can create a new `ITraktAuthorization` instance in one of the following ways:
 
 ```csharp
-using System;
 using TraktNet.Objects.Authentication;
 
 ITraktAuthorization authorization = TraktAuthorization.CreateWith("existing access token");
@@ -44,9 +43,6 @@ ITraktAuthorization authorization = TraktAuthorization.CreateWith(createdAt, "ex
 And then just pass it to your `TraktClient` instance:
 
 ```csharp
-using TraktNet;
-
-var client = new TraktClient(/*..*/);
 client.Authorization = authorization;
 ```
 
@@ -60,10 +56,7 @@ The workflow for authenticating users with the [traditional OAuth method](https:
 4. Get authorization with the PIN code provided by your users:
 
 ```csharp
-using TraktNet;
 using TraktNet.Objects.Authentication;
-
-var client = new TraktClient(/*..*/);
 
 string code = "12345678"; // PIN code from your users
 ITraktAuthorization authorization = await client.Authentication.GetAuthorizationAsync(code);
@@ -89,10 +82,7 @@ The workflow for authenticating users with the [Device method](https://trakt.doc
 3. Simultaneously you need to poll for the new authorization. This process will stop as soon as your users have authenticated your application. But the process will not take any longer than 10 minutes. If your users have not authenticated your application after the given time period, you need to start over the whole process as of step (1).
 
 ```csharp
-using TraktNet;
 using TraktNet.Objects.Authentication;
-
-var client = new TraktClient(/*..*/);
 
 ITraktAuthorization authorization = await client.Authentication.PollForAuthorizationAsync();
 ```
@@ -108,10 +98,7 @@ _**Note: A `TraktAuthenticationDeviceException` will be thrown, if `PollForAutho
 The Trakt authorization information will be valid for about 90 days for each one of your users. You need to refresh the authorization before the current one expires. Your `ITraktAuthorization` needs to have a valid refresh token set. You can check this with its property `IsRefreshPossible`. The `ITraktAuthorization` interface has the property `IsExpired`, that tells you if it is expired. To check, if an authorization was revoked by the user, you can call the following method:
 
 ```csharp
-using TraktNet;
 using TraktNet.Objects.Authentication;
-
-var client = new TraktClient(/*..*/);
 
 // Precondition: client.Authorization is already set
 bool expiredOrRevoked = await client.Authentication.CheckIfAuthorizationIsExpiredOrWasRevokedAsync();
@@ -125,10 +112,6 @@ bool expiredOrRevoked = await client.Authentication.CheckIfAuthorizationIsExpire
 Alternatively, you can directly check an access token:
 
 ```csharp
-using TraktNet;
-
-var client = new TraktClient(/*..*/);
-
 string myAccessToken = "access token";
 bool revoked = await client.Authentication.CheckIfAccessTokenWasRevokedOrIsNotValidAsync(myAccessToken);
 ```
@@ -136,10 +119,7 @@ bool revoked = await client.Authentication.CheckIfAccessTokenWasRevokedOrIsNotVa
 To actually refresh the current authorization, simply call the following method:
 
 ```csharp
-using TraktNet;
 using TraktNet.Objects.Authentication;
-
-var client = new TraktClient(/*..*/);
 
 // Precondition: client.Authorization is already set
 ITraktAuthorization newAuthorization = await client.Authentication.RefreshAuthorizationAsync();
@@ -152,9 +132,6 @@ _**Note: You don't need to pass the returned `ITraktAuthorization` to your `Trak
 Revoking the current authorization is also very simple:
 
 ```csharp
-using TraktNet;
-var client = new TraktClient(/*..*/);
-
 await client.Authentication.RevokeAuthorizationAsync();
 ```
 

@@ -46,3 +46,27 @@ else
 ```
 
 ## Response Headers
+
+Every response type (see above) contains response headers returned by the Trakt API.
+
+Following headers are available in `TraktResponse<TContentType>` and `TraktListResponse<TContentType>`:
+
+- `string SortBy`
+- `string SortHow`
+- `string AppliedSortBy`
+- `string AppliedSortHow`
+- `DateTime? StartDate`
+- `DateTime? EndDate`
+- `int? TrendingUserCount`
+- `uint? Page`
+- `uint? Limit`
+- `bool? IsPrivateUser`
+- `int? ItemId`
+- `string ItemType`
+
+Following headers are available in `TraktPagedResponse<TContentType>` additionally:
+
+- `int? PageCount`
+- `int? ItemCount`
+
+`TraktNoContentResponse` doesn't contain any headers.

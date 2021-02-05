@@ -70,3 +70,64 @@ Following headers are available in `TraktPagedResponse<TContentType>` additional
 - `int? ItemCount`
 
 `TraktNoContentResponse` doesn't contain any headers.
+
+## Example Usage
+
+```csharp
+using TraktNet;
+using TraktNet.Objects.Get.Shows;
+using TraktNet.Responses;
+using TraktNet.Requests.Parameters;
+
+var client = new TraktClient("client-id", "client-secret");
+
+// set this to false, if requests shouldn't throw any exceptions
+// enabled by default
+// client.Configuration.ThrowResponseExceptions = false;
+
+try
+{
+    TraktPagedResponse<ITraktTrendingShow> trendingShowsResponse = await client.Shows.GetTrendingShowsAsync(new TraktExtendedInfo() { Full = true }, 1, 10);
+
+    // implicit conversion to bool
+    // check for success not really necessary since exceptions are enabled
+    if (trendingShowsResponse) // IsSuccess == true && HasValue == true
+    {
+        // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
+        foreach (ITraktTrendingShow trendingShow in trendingShowsResponse)
+        {
+            Console.WriteLine($"Show: {trendingShow.Title} / Watchers: {trendingShow.Watchers}");
+        }
+
+        List<ITraktTrendingShow> trendingShows = trendingShowsResponse; // implicit conversion
+    }
+}
+catch (Exception ex)
+{
+    // ...
+}
+
+// ------------------------------------------------------
+// same request with throwing exceptions disabled
+client.Configuration.ThrowResponseExceptions = false;
+
+TraktPagedResponse<ITraktTrendingShow> trendingShowsResponse = await client.Shows.GetTrendingShowsAsync(new TraktExtendedInfo() { Full = true }, 1, 10);
+
+// implicit conversion to bool
+if (trendingShowsResponse) // IsSuccess == true && HasValue == true
+{
+    // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
+    foreach (ITraktTrendingShow trendingShow in trendingShowsResponse)
+    {
+        Console.WriteLine($"Show: {trendingShow.Title} / Watchers: {trendingShow.Watchers}");
+    }
+
+    List<ITraktTrendingShow> trendingShows = trendingShowsResponse; // implicit conversion
+}
+else
+{
+    // on failure,
+    // get the exception from the response
+    Console.WriteLine(trendingShowsResponse.Exception);
+}
+```

@@ -15,3 +15,7 @@ This is an overview of all namespaces in the `Trakt.NET` library.
 | `TraktNet.Responses` | Contains response classes like `TraktResponse`, `TraktListResponse` and `TraktPagedResponse`. |
 | `TraktNet.Services` | Contains Serialization- and Language-Service. |
 | `TraktNet.Utils` | Contains the utility classes `Pair` and `Range`.|
+
+[Previous Pages (Installation)](https://github.com/henrikfroehling/Trakt.NET/wiki/01-Installation)
+
+[Next Page (Basic Setup)](https://github.com/henrikfroehling/Trakt.NET/wiki/03-Basic-Setup)

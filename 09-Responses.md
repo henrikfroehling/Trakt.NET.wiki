@@ -141,3 +141,7 @@ else
     Console.WriteLine(trendingShowsResponse.Exception);
 }
 ```
+
+[Previous Page (Null Handling)](https://github.com/henrikfroehling/Trakt.NET/wiki/08-Null-Handling)
+
+[Next Page (Modules)](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules)

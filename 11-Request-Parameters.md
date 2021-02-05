@@ -41,4 +41,34 @@ var extendedInfo = new TraktExtendedInfo().SetMetadata().SetFull().SetNoSeasons(
 
 ## Filters
 
+There are four different filters you can use.
+
+- `TraktCalendarFilter` for all methods in the `TraktClient.Calendars`
+- `TraktMovieFilter` for some methods in the `TraktClient.Movies`
+- `TraktShowFilter` for some methods in the `TraktClient.Shows`
+- `TraktSearchModule` for the `GetTextQueryResultsAsync()` method in the `TraktClient.Search`
+
+Each filter has a fluent interface which allows you to chain its method calls. For example, create a `TraktCalendarFilter` instance like this.
+
+```csharp
+using TraktNet.Requests.Parameters.Filter;
+
+var filter = new TraktCalendarFilter().WithQuery("calendar movie")
+                                      .WithYears(2016)
+                                      .WithGenres("drama", "fantasy")
+                                      .WithLanguages("en", "de")
+                                      .WithCountries("us")
+                                      .WithRuntimes(30, 60)
+                                      .WithRatings(80, 95);
+```
+
+And edit it like this.
+
+```csharp
+filter.AddGenres("action", "science-fiction")
+      .AddLanguages("fr");
+```
+
+All methods, which begin with `With...` will overwrite existing values. If you want to add values, you must use a method, which begins with `Add...`. With `Clear()` you can remove all current values in a filter.
+
 ## Multiple Ids

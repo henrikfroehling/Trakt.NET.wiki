@@ -17,32 +17,32 @@
 - **[Async](https://github.com/henrikfroehling/Trakt.NET/wiki/06-Async)**
 - **[Exception Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/07-Exception-Handling)**
 - **[Null Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/08-Null-Handling)**
-- **[Responses]()**
-- **[Modules](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules)**
-  - [Authentication](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#authentication)
-  - [Calendar](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#calendar)
-  - [Certifications](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#certifications)
-  - [Checkins](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#checkins)
-  - [Comments](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#comments)
-  - [Countries](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#countries)
-  - [Genres](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#genres)
-  - [Languages](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#languages)
-  - [Lists](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#lists)
-  - [Movies](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#movies)
-  - [Networks](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#networks)
-  - [People](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#people)
-  - [Recommendations](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#recommendations)
-  - [Scrobble](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#scrobble)
-  - [Search](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#search)
-  - [Shows](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#shows)
-  - [Seasons](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#seasons)
-  - [Episodes](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#episodes)
-  - [Sync](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#sync)
-  - [Users](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Modules#users)
-- **[Request Parameters](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Request-Parameters)**
-  - [Extended Info](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Request-Parameters#extended-info)
-  - [Filters](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Request-Parameters#filters)
-  - [Multiple Ids](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Request-Parameters#multiple-ids)
-- **[Services](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Services)**
-  - [Serialization Service](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Services#serialization-service)
-  - [Language Service](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Services#language-service)
+- **[Responses](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses)**
+- **[Modules](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules)**
+  - [Authentication](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#authentication)
+  - [Calendar](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#calendar)
+  - [Certifications](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#certifications)
+  - [Checkins](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#checkins)
+  - [Comments](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#comments)
+  - [Countries](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#countries)
+  - [Genres](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#genres)
+  - [Languages](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#languages)
+  - [Lists](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#lists)
+  - [Movies](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#movies)
+  - [Networks](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#networks)
+  - [People](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#people)
+  - [Recommendations](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#recommendations)
+  - [Scrobble](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#scrobble)
+  - [Search](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#search)
+  - [Shows](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#shows)
+  - [Seasons](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#seasons)
+  - [Episodes](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#episodes)
+  - [Sync](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#sync)
+  - [Users](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#users)
+- **[Request Parameters](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters)**
+  - [Extended Info](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#extended-info)
+  - [Filters](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#filters)
+  - [Multiple Ids](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#multiple-ids)
+- **[Services](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services)**
+  - [Serialization Service](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services#serialization-service)
+  - [Language Service](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services#language-service)

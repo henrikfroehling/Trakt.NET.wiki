@@ -72,3 +72,98 @@ filter.AddGenres("action", "science-fiction")
 All methods, which begin with `With...` will overwrite existing values. If you want to add values, you must use a method, which begins with `Add...`. With `Clear()` you can remove all current values in a filter.
 
 ## Multiple Ids
+
+The methods `TraktClient.Movies.GetMultipleMoviesAsync()`, `TraktClient.Shows.GetMultipleShowsAsync()`, `TraktClient.Seasons.GetMultipleSeasonsAsync()`, `TraktClient.Episodes.GetMultipleEpisodesAsync()`, `TraktClient.People.GetMultiplePersonsAsync()` and `TraktClient.Users.GetMultipleCustomListsAsync()` require each a collection of mutliple ids of objects, which you want to retrieve, as an argument.
+
+| Method | Collection |
+|--------|------------|
+| `TraktClient.Movies.GetMultipleMoviesAsync()` | `TraktMultipleObjectsQueryParams` |
+| `TraktClient.Shows.GetMultipleShowsAsync()` | `TraktMultipleObjectsQueryParams` |
+| `TraktClient.Seasons.GetMultipleSeasonsAsync()` | `TraktMultipleSeasonsQueryParams` |
+| `TraktClient.Episodes.GetMultipleEpisodesAsync()` | `TraktMultipleEpisodesQueryParams` |
+| `TraktClient.People.GetMultiplePersonsAsync()` | `TraktMultipleObjectsQueryParams` |
+| `TraktClient.Users.GetMultipleCustomListsAsync()` | `TraktMultipleUserListsQueryParams` |
+
+#### `TraktMultipleObjectsQueryParams`
+
+```csharp
+var queryParams = new TraktMultipleObjectsQueryParams
+{
+    // { id[, extended info] }
+    "id-1",
+    { "id-2", new TraktExtendedInfo { Full = true } },
+    "id-3"
+};
+
+// or
+
+var queryParams = new TraktMultipleObjectsQueryParams();
+
+queryParams.Add("id-1");
+queryParams.Add("id-2", new TraktExtendedInfo { Full = true });
+queryParams.Add("id-3");
+```
+
+#### `TraktMultipleSeasonsQueryParams`
+
+```csharp
+var queryParams = new TraktMultipleSeasonsQueryParams
+{
+    // { show-id, seasonnumber[, extended info] }
+    { "show-id-1", 1 },
+    { "show-id-2", 3, new TraktExtendedInfo { Full = true } },
+    { "show-id-3", 2 }
+};
+
+// or
+
+var queryParams = new TraktMultipleSeasonsQueryParams();
+
+queryParams.Add("show-id-1", 1);
+queryParams.Add("show-id-2", 3, new TraktExtendedInfo { Full = true });
+queryParams.Add("show-id-3", 2);
+```
+
+#### `TraktMultipleEpisodesQueryParams`
+
+```csharp
+var queryParams = new TraktMultipleEpisodesQueryParams
+{
+    // { show-id, seasonnumber, episodenumber[, extended info] }
+    { "show-id-1", 1, 1 },
+    { "show-id-2", 3, 5, new TraktExtendedInfo { Full = true } },
+    { "show-id-3", 2, 1 }
+};
+
+// or
+
+var queryParams = new TraktMultipleEpisodesQueryParams();
+
+queryParams.Add("show-id-1", 1, 1);
+queryParams.Add("show-id-2", 3, 5, new TraktExtendedInfo { Full = true });
+queryParams.Add("show-id-3", 2, 1);
+```
+
+#### `TraktMultipleUserListsQueryParams`
+
+```csharp
+var queryParams = new TraktMultipleUserListsQueryParams
+{
+    // { username, list-id }
+    { "username-1", "list-id-1" },
+    { "username-2", "list-id-3" },
+    { "username-3", "list-id-5" }
+};
+
+// or
+
+var queryParams = new TraktMultipleUserListsQueryParams();
+
+queryParams.Add("username-1", "list-id-1");
+queryParams.Add("username-2", "list-id-3");
+queryParams.Add("username-3", "list-id-5");
+```
+
+[Previous Page (Modules)](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules)
+
+[Next Page (Services)](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services)

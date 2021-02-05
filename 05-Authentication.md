@@ -2,7 +2,7 @@ Authentication is necessary if you need to call Trakt API requests, that require
 
 The Trakt API provides two methods for authenticating users and both are supported by the library. See [here](https://github.com/henrikfroehling/Trakt.NET/wiki/05-Authentication#oauth-authentication) and [here](https://github.com/henrikfroehling/Trakt.NET/wiki/05-Authentication#device-authentication) for more information.
 
-### Authorization
+## Authorization
 
 Authorization information for the Trakt API contains not only the access token but also a refresh token, that makes it possible to retrieve new authorization information without authenticating the user again and without the need of the user to interact.
 
@@ -50,7 +50,7 @@ var client = new TraktClient(/*..*/);
 client.Authorization = authorization;
 ```
 
-### OAuth Authentication
+## OAuth Authentication
 
 The workflow for authenticating users with the [traditional OAuth method](https://trakt.docs.apiary.io/#reference/authentication-oauth) is the following:
 
@@ -80,7 +80,7 @@ _**Note: A `TraktAuthenticationOAuthException` will be thrown if the code provid
 
 [Here](https://github.com/henrikfroehling/Trakt.NET-Examples/blob/develop/Source/Trakt.NET-Examples/Authentication/TraktOAuthAuthenticationExample/OAuthAuthentication.cs) is an example of how to authenticate a user with OAuth Authentication.
 
-### Device Authentication
+## Device Authentication
 
 The workflow for authenticating users with the [Device method](https://trakt.docs.apiary.io/#reference/authentication-devices) is the following:
 
@@ -103,7 +103,7 @@ _**Note: A `TraktAuthenticationDeviceException` will be thrown, if `PollForAutho
 
 [Here](https://github.com/henrikfroehling/Trakt.NET-Examples/blob/develop/Source/Trakt.NET-Examples/Authentication/TraktDeviceAuthenticationExample/DeviceAuthentication.cs) is an example of how to authenticate a user with Device Authentication.
 
-### Refresh Authentication
+## Refresh Authentication
 
 The Trakt authorization information will be valid for about 90 days for each one of your users. You need to refresh the authorization before the current one expires. Your `ITraktAuthorization` needs to have a valid refresh token set. You can check this with its property `IsRefreshPossible`. The `ITraktAuthorization` interface has the property `IsExpired`, that tells you if it is expired. To check, if an authorization was revoked by the user, you can call the following method:
 
@@ -147,7 +147,7 @@ ITraktAuthorization newAuthorization = await client.Authentication.RefreshAuthor
 
 _**Note: You don't need to pass the returned `ITraktAuthorization` to your `TraktClient` instance. This happens automatically inside the library.**_
 
-### Revoke Authentication
+## Revoke Authentication
 
 Revoking the current authorization is also very simple:
 

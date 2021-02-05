@@ -16,6 +16,6 @@ This is an overview of all namespaces in the `Trakt.NET` library.
 | `TraktNet.Services` | Contains Serialization- and Language-Service. |
 | `TraktNet.Utils` | Contains the utility classes `Pair` and `Range`.|
 
-[Previous Pages (Installation)](https://github.com/henrikfroehling/Trakt.NET/wiki/01-Installation)
+[Previous Page (Installation)](https://github.com/henrikfroehling/Trakt.NET/wiki/01-Installation)
 
 [Next Page (Basic Setup)](https://github.com/henrikfroehling/Trakt.NET/wiki/03-Basic-Setup)

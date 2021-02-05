@@ -1,77 +1,39 @@
-### Authentication
+## Authentication
 
-***
+## Calendar
 
-### Calendar
+## Certifications
 
-***
+## Checkins
 
-### Certifications
+## Comments
 
-***
+## Countries
 
-### Checkins
+## Genres
 
-***
+## Languages
 
-### Comments
+## Lists
 
-***
+## Movies
 
-### Countries
+## Networks
 
-***
+## People
 
-### Genres
+## Recommendations
 
-***
+## Scrobble
 
-### Languages
+## Search
 
-***
+## Shows
 
-### Lists
+## Seasons
 
-***
+## Episodes
 
-### Movies
+## Sync
 
-***
-
-### Networks
-
-***
-
-### People
-
-***
-
-### Recommendations
-
-***
-
-### Scrobble
-
-***
-
-### Search
-
-***
-
-### Shows
-
-***
-
-### Seasons
-
-***
-
-### Episodes
-
-***
-
-### Sync
-
-***
-
-### Users
+## Users

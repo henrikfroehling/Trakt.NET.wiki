@@ -27,3 +27,7 @@ You can toggle this behaviour with the following setting:
 ```csharp
 client.Configuration.ThrowResponseExceptions = true;
 ```
+
+[Previous Page (Basic Setup)](https://github.com/henrikfroehling/Trakt.NET/wiki/03-Basic-Setup)
+
+[Next Page (Authentication)](https://github.com/henrikfroehling/Trakt.NET/wiki/05-Authentication)

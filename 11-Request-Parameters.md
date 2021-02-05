@@ -87,6 +87,8 @@ The methods `TraktClient.Movies.GetMultipleMoviesAsync()`, `TraktClient.Shows.Ge
 #### `TraktMultipleObjectsQueryParams`
 
 ```csharp
+using TraktNet.Modules;
+
 var queryParams = new TraktMultipleObjectsQueryParams
 {
     // { id[, extended info] }
@@ -107,6 +109,8 @@ queryParams.Add("id-3");
 #### `TraktMultipleSeasonsQueryParams`
 
 ```csharp
+using TraktNet.Modules;
+
 var queryParams = new TraktMultipleSeasonsQueryParams
 {
     // { show-id, seasonnumber[, extended info] }
@@ -127,6 +131,8 @@ queryParams.Add("show-id-3", 2);
 #### `TraktMultipleEpisodesQueryParams`
 
 ```csharp
+using TraktNet.Modules;
+
 var queryParams = new TraktMultipleEpisodesQueryParams
 {
     // { show-id, seasonnumber, episodenumber[, extended info] }
@@ -147,6 +153,8 @@ queryParams.Add("show-id-3", 2, 1);
 #### `TraktMultipleUserListsQueryParams`
 
 ```csharp
+using TraktNet.Modules;
+
 var queryParams = new TraktMultipleUserListsQueryParams
 {
     // { username, list-id }

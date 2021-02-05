@@ -18,6 +18,10 @@
 - **[Exception Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/07-Exception-Handling)**
 - **[Null Handling](https://github.com/henrikfroehling/Trakt.NET/wiki/08-Null-Handling)**
 - **[Responses](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses)**
+  - [Response Properties](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses#response-properties)
+  - [Exceptions](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses#exceptions)
+  - [Response Headers](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses#response-headers)
+  - [Example Usage](https://github.com/henrikfroehling/Trakt.NET/wiki/09-Responses#example-usage)
 - **[Modules](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules)**
   - [Authentication](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#authentication)
   - [Calendar](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules#calendar)

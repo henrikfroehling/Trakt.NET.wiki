@@ -93,6 +93,11 @@ try
     // check for success not really necessary since exceptions are enabled
     if (trendingShowsResponse) // IsSuccess == true && HasValue == true
     {
+        Console.WriteLine($"Current Page: {trendingShowsResponse.Page}");
+        Console.WriteLine($"Current Page Limit: {trendingShowsResponse.Limit}");
+        Console.WriteLine($"Page Count: {trendingShowsResponse.PageCount}");
+        Console.WriteLine($"Total Item Count: {trendingShowsResponse.ItemCount}");
+
         // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
         foreach (ITraktTrendingShow trendingShow in trendingShowsResponse)
         {
@@ -116,6 +121,11 @@ TraktPagedResponse<ITraktTrendingShow> trendingShowsResponse = await client.Show
 // implicit conversion to bool
 if (trendingShowsResponse) // IsSuccess == true && HasValue == true
 {
+    Console.WriteLine($"Current Page: {trendingShowsResponse.Page}");
+    Console.WriteLine($"Current Page Limit: {trendingShowsResponse.Limit}");
+    Console.WriteLine($"Page Count: {trendingShowsResponse.PageCount}");
+    Console.WriteLine($"Total Item Count: {trendingShowsResponse.ItemCount}");
+
     // TraktPagedResponse and TraktListResponse implement IEnumerable<TContentType>
     foreach (ITraktTrendingShow trendingShow in trendingShowsResponse)
     {

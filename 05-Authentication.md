@@ -136,3 +136,7 @@ await client.Authentication.RevokeAuthorizationAsync();
 ```
 
 _**Note: After a successful call to `RevokeAuthorizationAsync()`, `client.Authorization` will return a default and invalid `ITraktAuthorization` instance.**_
+
+[Previous Page (Configuration)](https://github.com/henrikfroehling/Trakt.NET/wiki/04-Configuration)
+
+[Next Page (Async)](https://github.com/henrikfroehling/Trakt.NET/wiki/06-Async)

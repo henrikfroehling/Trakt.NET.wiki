@@ -172,6 +172,10 @@ queryParams.Add("username-2", "list-id-3");
 queryParams.Add("username-3", "list-id-5");
 ```
 
+## Post Objects (Post Builder)
+
+TODO
+
 [Previous Page (Modules)](https://github.com/henrikfroehling/Trakt.NET/wiki/10-Modules)
 
 [Next Page (Services)](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services)

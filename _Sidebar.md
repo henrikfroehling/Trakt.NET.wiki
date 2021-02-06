@@ -43,6 +43,7 @@
   - [Extended Info](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#extended-info)
   - [Filters](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#filters)
   - [Multiple Ids](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#multiple-ids)
+  - [Post Objects (Post Builder)](https://github.com/henrikfroehling/Trakt.NET/wiki/11-Request-Parameters#post-objects-post-builder)
 - **[Services](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services)**
   - [Serialization Service](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services#serialization-service)
   - [Language Service](https://github.com/henrikfroehling/Trakt.NET/wiki/12-Services#language-service)

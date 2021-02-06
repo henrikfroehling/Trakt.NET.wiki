@@ -1,6 +1,4 @@
-#### Library API Documentation
-
-#### Usage Guide
+## Library API Documentation
 
 - **[Installation](https://github.com/henrikfroehling/Trakt.NET/wiki/01-Installation)**
   - [NuGet](https://github.com/henrikfroehling/Trakt.NET/wiki/01-Installation#nuget)

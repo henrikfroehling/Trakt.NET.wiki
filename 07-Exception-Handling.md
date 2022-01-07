@@ -5,7 +5,7 @@ using TraktNet.Exceptions;
 
 try
 {
-    var result = await client.[ModuleName].[MethodName]Async([parameters]);
+    var result = await client.[ModuleName].[MethodName]Async([arguments]);
 }
 catch (TraktException ex)
 {
